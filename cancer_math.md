@@ -50,7 +50,8 @@ Pixel is a unit of a flat image. Voxel (volume pixel or volumetric picture eleme
 \{ color_{i,j,k}  \}, i = \overline{1..x}, j = \overline{1..y},k = \overline{1..z}
 </jsmath>
 
-http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+
+![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}})
 
 # Rotating Images 
   - Rotate 2D image by given center and angle
