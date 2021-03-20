@@ -1,8 +1,8 @@
 ====== CancerMath.org ======
 
-Math helps. This project is dedicated for problems handled by math and software which arise while cancer treatment. Math support starts from interpretation and filtering of tomography data, followed by multiple tasks of screening and visualization, distance-area-volume estimation, optimization of parameters for gamma-knives, modeling and prototyping.
+Math helps. This project is dedicated for problems handled by math and software which arise while cancer treatment. Math support starts from interpretation and filtering of tomography data, followed by tasks of screening and visualization, distance-area-volume estimation, optimization of parameters for gamma-knives, modeling and prototyping.
 
-Main directions of development are quantitative and statistical analysis; machine learning for tumor recognition automation. **[[http://anyintelli.com/products/tumor-analysis-software|aidScans]]** solution is presented for scanner constructors and cancer researchers attention.
+Main directions of development are quantitative and statistical analysis; machine learning for tumor recognition automation. **[aidScans](http://anyintelli.com/products/tumor-analysis-software** solution is presented for scanner constructors and cancer researchers attention.
 
 
 ===== IT-specialists and students =====
@@ -11,7 +11,7 @@ Educate yourself in the problem-specific IT-questions. Take a look on materials 
 
 ===== M.D. researchers =====
 
-**Visualization, quantitative analysis** and simulation (**computer modeling**) customized by your research to **check results**, **confirm hypothesis**, **process observation data**, create **interactive illustration** for your research etc. You may see some practical example of mentioned techniques implemented in **[[http://anyintelli.com/products/tumor-analysis-software|aidScans]]** solution.
+**Visualization, quantitative analysis** and simulation (**computer modeling**) customized by your research to **check results**, **confirm hypothesis**, **process observation data**, create **interactive illustration** for your research etc. You may see some practical example of mentioned techniques implemented in **[aidScans](http://anyintelli.com/products/tumor-analysis-software)** solution.
 
 ===== Device makers =====
 
