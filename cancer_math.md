@@ -28,7 +28,7 @@ We would concentrate our attention on MRI and CT scanners. The devices are gathe
 
 The colors at this image are basically linked to density of a tissue. Hounsfield scale defines density of water as 0 Hounsfield unit (HU), density of air as -1000 HU, muscles - +40 HU, bones - +400 HU.((http://en.wikipedia.org/wiki/Hounsfield_scale)).
 
-Geometry of measurements could be different: some scanners take measurements by circle trajectory , another ones - by fan, some devices are linear.(((#Simulators])).
+Geometry of measurements could be different: some scanners take measurements by circle trajectory , another ones - by fan, some devices are linear.(#simulators).
 
 As you may see the first task that occurs is reconstruction of solid image from such a discrete measurements.
 
