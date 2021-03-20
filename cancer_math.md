@@ -72,7 +72,7 @@ Next stage is filtering and removing of artifacts.
 # Estimation of distances, area, volume
 
 # Optimization of trajectories of gamma-rays
-Wh[Using Abstract Math to Treat Cancer]en patient model is reconstructed, and tumor is located. One of possible applications is gamma-knives ((http://en.wikipedia.org/wiki/Gamma_knife)). Quite important is to find optimal ratio between accuracy of treatment and radiation which a patient gets (((http://www.livescience.com/technology/080222-bts-polyak.html))).
+Wh[Using Abstract Math to Treat Cancer]en patient model is reconstructed, and tumor is located. One of possible applications is gamma-knives (http://en.wikipedia.org/wiki/Gamma_knife). Quite important is to find optimal ratio between accuracy of treatment and radiation which a patient gets (http://www.livescience.com/technology/080222-bts-polyak.html).
 
 
 # A Tumor Growth Prediction
