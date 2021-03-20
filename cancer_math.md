@@ -22,13 +22,13 @@ Materials below are structured in context of that or another processing layer. T
 
 Scanners. The devices are different. They are eyes of computers. Some of them allows to see what human eye sees (3D-scanners), some of them gather data of object shape, another ones may gather color data as well. Another devices allows to see deeper (4D/5D scanners like ultrasound, MRI and CT) and named as tomography (sometimes internal vision (intervision)). 
 
-The ways how the devices gather information about objects are so different and demonstrate how far and how smart could be engineer idea: active and passive, different geometries of measurements, homemade and industrial etc.((http://en.wikipedia.org/wiki/3D_scanner))
+The ways how the devices gather information about objects are so different and demonstrate how far and how smart could be engineer idea: active and passive, different geometries of measurements, homemade and industrial etc. (http://en.wikipedia.org/wiki/3D_scanner)
 
 We would concentrate our attention on MRI and CT scanners. The devices are gathering information in slices ("tomos" means slice from Greek). And at each section scanner does finite number of measurements that allows then to build an image of the slice.
 
-The colors at this image are basically linked to density of a tissue. Hounsfield scale defines density of water as 0 Hounsfield unit (HU), density of air as -1000 HU, muscles - +40 HU, bones - +400 HU.((http://en.wikipedia.org/wiki/Hounsfield_scale)).
+The colors at this image are basically linked to density of a tissue. Hounsfield scale defines density of water as 0 Hounsfield unit (HU), density of air as -1000 HU, muscles - +40 HU, bones - +400 HU. (http://en.wikipedia.org/wiki/Hounsfield_scale).
 
-Geometry of measurements could be different: some scanners take measurements by circle trajectory , another ones - by fan, some devices are linear.(#simulators).
+Geometry of measurements could be different: some scanners take measurements by circle trajectory , another ones - by fan, some devices are linear. [simulators](#simulators).
 
 As you may see the first task that occurs is reconstruction of solid image from such a discrete measurements.
 
