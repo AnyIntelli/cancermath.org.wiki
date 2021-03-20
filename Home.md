@@ -25,7 +25,7 @@ The process of device data interpretation starting from signals and going to ima
 
 The key mission of the project is availability and quality increase of health-care to people. The project is focused on reducing cancer treatment costs by automation software, which leads to resource usage optimization and mass solution deployments.
 
-[[Cancer math|The project]] gathers materials about:
+[The project](cancer_math) gathers materials about:
 
   - Data gathering (mechanics, energy selection, geometry defined by scanner maker)
   - Reconstruction (by measured discreet data, scalable raster model reconstructed)
