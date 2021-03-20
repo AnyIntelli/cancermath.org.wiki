@@ -1,11 +1,11 @@
-====== Cancer math project ======
+# Cancer math project
 
 Status: in development, February, 2013.
-===== Abstract =====
+# Abstract
 
 Math helps. This project is dedicated for problems handled by math and software which arise while cancer treatment. The journey of math support starts from interpretation and filtering of tomography data, followed by multiple tasks of screening and visualization, distance-area-volume estimation, optimization of parameters for gamma-knives, modeling and prototyping.
 
-===== Overview =====
+# Overview
 
 Materials below are structured in context of that or another processing layer. There are next layers of data processing:
   - Data gathering (mechanics, energy selection, geometry defined by scanner maker)
@@ -18,7 +18,7 @@ Materials below are structured in context of that or another processing layer. T
   - Optimization of trajectories of gamma-rays
   - Tumor growth prediction
 
-===== Data gathering =====
+# Data gathering
 
 Scanners. The devices are different. They are eyes of computers. Some of them allows to see what human eye sees (3D-scanners), some of them gather data of object shape, another ones may gather color data as well. Another devices allows to see deeper (4D/5D scanners like ultrasound, MRI and CT) and named as tomography (sometimes internal vision (intervision)). 
 
@@ -32,7 +32,7 @@ Geometry of measurements could be different: some scanners take measurements by 
 
 As you may see the first task that occurs is reconstruction of solid image from such a discrete measurements.
 
-===== Reconstruction =====
+# Reconstruction
 
 Algorithms work with discreet data. The same story is with visualization of images. It is common way to distribute images as 2D-arrays of pixels. 2D-array is a discreet grid of a picture human eye could see. This representation has height and width, representing number of rows and columns in the grid. Thus the grid is rectangular.
 
@@ -50,33 +50,33 @@ Pixel is a unit of a flat image. Voxel (volume pixel or volumetric picture eleme
 \{ color_{i,j,k}  \}, i = \overline{1..x}, j = \overline{1..y},k = \overline{1..z}
 </jsmath>
 
-===== Rotating Images =====
+# Rotating Images 
   - Rotate 2D image by given center and angle
   - Rotate volumetric image by given center and angles
-===== Symmetry of Images =====
+# Symmetry of Images 
   - Find center and angle maximizing symmetry of the image 
   - Find center and angles maximizing symmetry of the volume
-===== Filtering =====
+# Filtering
 
 Next stage is filtering and removing of artifacts.
 
-===== Post-processing =====
+# Post-processing
 
 Next stage is filtering and removing of artifacts.
 
 
-===== Volumetric modeling and visualization =====
+# Volumetric modeling and visualization
 
  At this point we are getting a set of slices that describe patient. However it is not convenient for some purposes to look at flat images, so number of application layer tasks arise. Such as 3D/4D/5D modeling and further visualization of the models, search for anomalies (tumors), auto selection of tumors and auto-segmentation, anatomical lengths measurement, tumor/organ area ration calculation, tumor/organ volume ratio calculation etc.
 
-===== Segmentation and vectorization =====
-===== Estimation of distances, area, volume ===== 
+# Segmentation and vectorization
+# Estimation of distances, area, volume
 
-===== Optimization of trajectories of gamma-rays ===== 
+# Optimization of trajectories of gamma-rays
 When patient model is reconstructed, and tumor is located. One of possible applications is gamma-knives ((http://en.wikipedia.org/wiki/Gamma_knife)). Quite important is to find optimal ratio between accuracy of treatment and radiation which a patient gets (([[http://www.livescience.com/technology/080222-bts-polyak.html|Using Abstract Math to Treat Cancer]])).
 
 
-===== A Tumor Growth Prediction =====
+# A Tumor Growth Prediction
 
 Math models for tumor grow prediction. That's pretty actual - see two links at press.
 
@@ -85,7 +85,7 @@ Perfect system. It takes data in DICOM/Analyze format (set of flat images). Sear
 Allows to setup parameters of growth. Shows it.
 
 Correctness. Compares modeled growth with actual growth.
-===== Risk Factors =====
+# Risk Factors
 
   * [[How to avoid brain tumors]]
   * [[http://www.ncbi.nlm.nih.gov/pubmedhealth/PMH0002267/|Causes, incidence, and risk factors]]
