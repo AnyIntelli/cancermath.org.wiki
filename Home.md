@@ -1,27 +1,27 @@
-====== CancerMath.org ======
+# CancerMath.org
 
 Math helps. This project is dedicated for problems handled by math and software which arise while cancer treatment. Math support starts from interpretation and filtering of tomography data, followed by tasks of screening and visualization, distance-area-volume estimation, optimization of parameters for gamma-knives, modeling and prototyping.
 
 Main directions of development are quantitative and statistical analysis; machine learning for tumor recognition automation. **[aidScans](http://anyintelli.com/products/tumor-analysis-software** solution is presented for scanner constructors and cancer researchers attention.
 
 
-===== IT-specialists and students =====
+# IT-specialists and students
 
 Educate yourself in the problem-specific IT-questions. Take a look on materials gathered on this site to see how you can (help) fight oncology diseases.
 
-===== M.D. researchers =====
+# M.D. researchers
 
 **Visualization, quantitative analysis** and simulation (**computer modeling**) customized by your research to **check results**, **confirm hypothesis**, **process observation data**, create **interactive illustration** for your research etc. You may see some practical example of mentioned techniques implemented in **[aidScans](http://anyintelli.com/products/tumor-analysis-software)** solution.
 
-===== Device makers =====
+# Device makers
 
 Well, you already know that getting device working is serious challenge. Software components are making this challenge beatable. The solutions are available starting from basic **software** data **viewing and visualization** and up to **back-projection, signal filtering, artifacts preventing, auto-segmentation algorithms and 3D+ modeling, quantitative estimations and statistical analysis**.
 
-===== Mathematicians =====
+# Mathematicians
 
 The process of device data interpretation starting from signals and going to images and from images to 3D, 4D, 5D visual models or estimation of ones means number of algorithms. The **software framework is available for you**. The application lets you getting your algorithm working as component of solid solution, demonstrating it effectiveness, purposes and optimization value.
 
-===== Mission =====
+# Mission
 
 The key mission of the project is availability and quality increase of health-care to people. The project is focused on reducing cancer treatment costs by automation software, which leads to resource usage optimization and mass solution deployments.
 
@@ -38,8 +38,8 @@ The key mission of the project is availability and quality increase of health-ca
   - Optimization of trajectories of gamma-rays 
 
 
-====== AnyIntelli Inc. ======
+# AnyIntelli Inc.
 
-CancerMath.org is powered by [[http://anyintelli.com|AnyIntelli Inc.]] The company generalizes research results accumulated within the project, supports and manages the development and provides consulting services.
+CancerMath.org is powered by [AnyIntelli Inc.](http://anyintelli.com) The company generalizes research results accumulated within the project, supports and manages the development and provides consulting services.
 
-You could get in touch with us at [[http://twitter.com/anyintelli|twitter]] and [[http://www.facebook.com/AnyIntelli/|facebook]].
+You could get in touch with us at [twitter](http://twitter.com/anyintelli) and [facebook](http://www.facebook.com/AnyIntelli/).
