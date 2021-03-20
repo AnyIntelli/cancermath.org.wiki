@@ -47,7 +47,7 @@ Back-projection by Fourier transform etc.
 # Volumetric Images
 Pixel is a unit of a flat image. Voxel (volume pixel or volumetric picture element) is one for volumetric images:
 
-![](http://chart.apis.google.com/chart?cht=tx&chl=m=\{ color_{i,j,k}  \}, i = \overline{1..x}, j = \overline{1..y},k = \overline{1..z})
+![](http://chart.apis.google.com/chart?cht=tx&chl=m=\{color_{i,j,k}\},i=\overline{1..x},j=\overline{1..y},k=\overline{1..z})
 
 # Rotating Images 
   - Rotate 2D image by given center and angle
