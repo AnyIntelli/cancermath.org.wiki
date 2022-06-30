@@ -1,5 +1,5 @@
-# CancerMath.org
-
+# CancerMath.org (DEPRECATED)
+  
 Math helps. This project is dedicated for problems handled by math and software which arise while cancer treatment. Math support starts from interpretation and filtering of tomography data, followed by tasks of screening and visualization, distance-area-volume estimation, optimization of parameters for gamma-knives, modeling and prototyping.
 
 Main directions of development are quantitative and statistical analysis; machine learning for tumor recognition automation. **[aidScans](http://anyintelli.com/products/tumor-analysis-software)** solution is presented for scanner constructors and cancer researchers attention.
