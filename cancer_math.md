@@ -1,6 +1,7 @@
 # Cancer math project
 
-Status: in development, February, 2013.
+Status: DEPRECIATED, everything below is ARCHIVE ONLY
+
 # Abstract
 
 Math helps. This project is dedicated for problems handled by math and software which arise while cancer treatment. The journey of math support starts from interpretation and filtering of tomography data, followed by multiple tasks of screening and visualization, distance-area-volume estimation, optimization of parameters for gamma-knives, modeling and prototyping.
