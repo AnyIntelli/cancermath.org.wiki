@@ -1,6 +1,6 @@
 # Cancer math project
 
-Status: DEPRECIATED
+Status: DEPRECATED
 
 # Abstract
 
