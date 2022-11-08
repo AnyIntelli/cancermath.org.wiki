@@ -1,7 +1,7 @@
 DEPRECATED PROJECT
 ********
 
-> **[Download "Data Analysis"](https://github.com/AnyIntelli/cancermath.org/raw/main/da_setup.exe)** / Released - November 2013, Size - 2.3 MB, Platform - Windows XP+
+> **[Download "Data Analysis"](https://github.com/AnyIntelli/cancermath.org/raw/main/da_setup.exe)** / Released - November 2013 / Size - 2.3 MB / Platform - Windows XP+
 
 “Data Analysis” is a package with basic statistical data checks. It includes both one- and two-dimensional data visualization and evaluation of most used sample characteristics like **average, deviation, skewness, kurtosis, antikurtosis, Pearson’s variation coefficient** etc.
 
