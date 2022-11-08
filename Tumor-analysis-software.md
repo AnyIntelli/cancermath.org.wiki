@@ -21,6 +21,35 @@ All tumor areas were calculated, as well as volume of the tumor.
 
 ![Example 1. Volume](https://github.com/AnyIntelli/cancermath.org/raw/main/aidscans/volume.jpg)
 
+## Head 3D-model reconstruction
+The aidScans is able to render 3D-models of objects. The head model you can see below was reconstructed using set of MRI slices. The model itself, points and outlines, was obtained by the aidReady library.
+
+### Example 2. Slices
+170 head slices. Ones were received from a MRI tomograph. 
+
+![Example 2. Slices](https://raw.githubusercontent.com/AnyIntelli/cancermath.org/main/aidscans/head_samples.jpg)
+
+### Example 2. Surface noise filtering
+The head model was reconstructed using slices listed before.
+
+![Example 2. Surface noise filtering](https://raw.githubusercontent.com/AnyIntelli/cancermath.org/main/4_3_vs_4_4.png)
+
+### Example 2. 3D Model
+The head model was reconstructed using slices listed before.
+
+![Example 2. 3D Model](https://raw.githubusercontent.com/AnyIntelli/cancermath.org/main/aidscans/head_model.jpg)
+
+### Example 2. 3D Model. Export to AutoCAD. Wireframe.
+The head model was reconstructed using slices listed before.
+
+![Example 2. 3D Model. Export to AutoCAD. Wireframe.](https://github.com/AnyIntelli/cancermath.org/raw/main/aidscans/head_cad_2.png)
+
+### Example 2. 3D Model. Export to AutoCAD.
+The head model was reconstructed using slices listed before.
+
+![Example 2. 3D Model. Export to AutoCAD.](https://github.com/AnyIntelli/cancermath.org/raw/main/aidscans/head_cad_1.png)
+
+
 ## Video Examples
 * [Volume estimation](https://youtu.be/roZPi2e7Zhs)
 * [Angiogram](https://youtu.be/g9B5WSKqGUY)
