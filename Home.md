@@ -1,4 +1,4 @@
-# CancerMath.org (DEPRECIATED, everything below is ARCHIVE ONLY)
+# CancerMath.org (DEPRECATED, everything below is ARCHIVE ONLY)
   
 Math helps. This project is dedicated for problems handled by math and software which arise while cancer treatment. Math support starts from interpretation and filtering of tomography data, followed by tasks of screening and visualization, distance-area-volume estimation, optimization of parameters for gamma-knives, modeling and prototyping.
 
