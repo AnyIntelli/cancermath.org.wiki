@@ -1,7 +1,7 @@
 DEPRECATED PROJECT
 ********
 
-> **[Download aidCells](https://github.com/AnyIntelli/cancermath.org/raw/main/aidCells.zip)**
+> **[Download aidCells](https://github.com/AnyIntelli/cancermath.org/raw/main/aidcells.zip)**
 
 This application searches cells of an image and calculates their count. Each cell is marked by color. This demo application "thinks" that cell is isolated (by border of any color) continuous white sub-area of an image.
 
