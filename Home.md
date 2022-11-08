@@ -37,9 +37,3 @@ The key mission of the project is availability and quality increase of health-ca
   - Tumor growth modeling
   - Optimization of trajectories of gamma-rays 
 
-
-# AnyIntelli Inc.
-
-CancerMath.org is powered by [AnyIntelli Inc.](http://anyintelli.com) The company generalizes research results accumulated within the project, supports and manages the development and provides consulting services.
-
-You could get in touch with us at [twitter](http://twitter.com/anyintelli) and [facebook](http://www.facebook.com/AnyIntelli/).
