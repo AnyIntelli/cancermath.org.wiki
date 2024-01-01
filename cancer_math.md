@@ -204,7 +204,7 @@ Correctness. Compares modeled growth with actual growth.
   - http://radiology.rsna.org/content/212/3/811.full
 
 # CT/MRI Data
-  - [4D and 5D DICOM samples: prostate cancer, brain, skull, skeleton, heart, knee...](https://www.aycan.de/sample-dicom-images.html/)
+  - [4D and 5D DICOM samples: prostate cancer, brain, skull, skeleton, heart, knee...](https://www.aycan.de/sample-dicom-images.html)
   - http://plastimatch.org/data_sources.html
   - [ Brain sample](http://webscripts.softpedia.com/script/Scientific-Engineering-Ruby/Medical/DICOM-Example-Files-34432.html)
   - [DICOM 3D-data](ftp://ftp.erl.wustl.edu/pub/dicom/images/version3/)
