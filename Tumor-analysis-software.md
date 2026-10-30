@@ -1,4 +1,4 @@
-DEPRECATED PROJECT
+SUSPENDED PROJECT
 ********
 > **[Download "aidScans 4.7"](https://github.com/AnyIntelli/cancermath.org/raw/main/aidscans_4.7_setup.exe)** / Released - November 2013 / Size - 3.9 MB / Platform - Windows 7+
 
