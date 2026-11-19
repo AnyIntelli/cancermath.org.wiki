@@ -210,7 +210,7 @@ Correctness. Compares modeled growth with actual growth.
   - [DICOM 3D-data](ftp://ftp.erl.wustl.edu/pub/dicom/images/version3/)
   - [Colon, thorax, corpus](http://www.mve.info/Download/index.htm)
   - [Brain atlas](http://brainmaps.org/)
-  - [Cyceron: Brain atlas](http://www.cyceron.fr/web/a_brain_atlas_for_healthy_elderly.html)
+  - [Brain atlas](https://www.gin.cnrs.fr/en/tools/atlas/)
   
 
 # Simulators
